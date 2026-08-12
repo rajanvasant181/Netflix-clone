@@ -1,0 +1,479 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    background-color: black;
+}
+
+.main{
+    background-image: url("assets/IN-en-20260706-TRIFECTA-perspective_2f2fae68-6962-4d52-8cc2-1fe6ef5c6a56_large.jpg");
+    height: 85vh;
+    position: relative;
+    background-position: center center ;
+    background-repeat: no-repeat;
+    background-size: max(1800px,100vw);
+}
+
+.box{
+    height: 85vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+.main nav{
+    max-width: 65vw;
+    width:100%;
+    height: 62px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    padding-top: 10px;
+    /* gap: 40px; */
+    
+}
+
+.main nav .logo{
+    width: 180px;
+    position:relative; 
+    z-index: 10; 
+    align-items: center;
+    
+}
+
+.main nav .button-container{
+    position:relative; 
+    z-index: 10;
+    align-items: center;
+    display: flex;
+    gap:10px;
+}
+
+.main nav .language-btn{
+    border: 1px solid rgb(167, 166, 166);
+    border-radius: 2px;
+    background: rgba(1,1,1,0.4);
+    
+    color: white;
+    padding: 6px 30px;
+    font-weight: 900;
+    z-index: 10;
+    position: relative;
+}
+
+.main nav .signin-btn{
+    border:none;
+    border-radius: 4px;
+    background-color: red;
+    color: white;
+    padding: 8px 16px;
+    font-weight: 600;
+    
+}
+
+.hero{
+    height: calc(100% - 67px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+    cursor:default;
+    
+    gap: 30px;
+}
+
+.hero .text1{
+    font-weight:900;
+    font-size: 60px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.hero .text2{
+    font-weight: bolder;
+    font-size: 20px;
+    text-align: center;
+    max-width: 600px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .text3{
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    max-width: 600px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .email {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .email .input{
+    padding: 10px 60px;
+    background-color: rgba(1,1,1,0.7);
+    /* opacity: 0.7; */
+    color: white;
+    border: 1px solid rgb(167, 166, 166);
+    font-size: 20px;
+}
+
+.hero .email .start-btn {
+   padding: 13px 50px;
+    background-color: red;
+    color: white;
+    font-weight: 900;
+    border: none;
+    width: 100%;
+    font-size: 18px;
+}
+
+.saperation{
+    height: 8px;
+    background-color: rgb(46, 44, 44);
+
+}
+
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 60vw;
+    margin:auto;
+    color: white;
+    padding-top: 15px;
+}
+
+.first .secTxt{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first .txt1{
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.first .txt2{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.secImg{
+    position: relative;
+}
+
+.secImg img{
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video{
+   /* position: absolute;
+    top: 61px;
+    right: 53px;
+    width: 22vw; */
+       position: absolute;
+    top: 21%;
+    right: 14%;
+    width: 22vw;
+}
+
+.faq{
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding:34px;
+}
+
+.faq h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.faqbox{
+    transition: all 1s ease-out;
+    font-size: 24px;
+    display: flex;    
+    justify-content: space-between;    
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 60vw;  
+    margin: 34px auto;    
+    cursor: pointer;
+}
+
+footer{
+    
+    color:white;
+    padding: 34px;
+    justify-items: center;
+    font-size: 15px;
+    
+}
+
+footer p{
+    /* text-align: center; */
+    margin: 30px 15px ;
+}
+
+
+.f-container{
+    justify-items: center; 
+    /* text-decoration: underline; */
+    display: flex;
+    gap: 100px;
+    
+}
+
+.f{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.f-container .f a{
+    color: white;
+}
+
+.f1 .language-btn{
+    background-color: rgba(1, 1, 1, 0.4);;
+    color: white;
+    border: 1px solid rgb(167, 166, 166);
+    padding: 5px;
+}
+
+
+
+
+
+@media (max-width:645px) {
+
+
+    .main{
+        background-size: cover;
+    }
+
+    .main nav .logo{
+    width: 100px;
+    
+}
+
+.main nav .language-btn{
+    
+    padding: 4px 15px;
+    
+}
+
+.main nav .signin-btn{
+   
+    padding: 4px 8px;
+    
+    
+}
+
+.hero .text1{
+    
+    font-size: 40px;
+    
+}
+
+.hero .text2{
+    font-size: 12px;
+   
+}
+
+.hero .text3{
+    font-size: 10px;
+    
+}
+
+.hero .email .input{
+    padding: 8px 40px;
+    background-color: black;
+    opacity: 0.6;
+    color: white;
+    border: 1px solid rgb(167, 166, 166);
+    font-size: 12px;
+}
+
+.hero .email .start-btn{
+    padding:8px 40px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    width: 100%;
+    font-size: 12px;
+    
+
+}
+
+.first{
+    max-width: 80vw;
+}
+
+.first .txt1{
+    font-size: 30px;
+}
+
+.first .txt2{
+    font-size: 18px;
+}
+
+.faq h2{
+    font-size: 30px;
+
+}
+
+.faqbox{
+    font-size: 16px;
+     margin: 15px auto;
+}
+
+    
+}
+
+
+@media (max-width:458px) {
+
+
+    .main{
+        background-size: cover;
+    }
+
+    .main nav .logo{
+    width: 80px;
+    position:relative; 
+    z-index: 10; 
+    align-items: center;
+    
+}
+
+.main nav .language-btn{
+    border: 1px solid rgb(167, 166, 166);
+    border-radius: 2px;
+    background: black;
+    opacity: 0.6;
+    color: white;
+    padding: 4px 6px;
+    font-weight: 900;
+    z-index: 10;
+    position: relative;
+    font-size: 10px;
+}
+
+.main nav .signin-btn{
+    border:none;
+    border-radius: 4px;
+    background-color: red;
+    color: white;
+    padding: 4px 4px;
+    font-weight: 600;
+    font-size: 10px;
+    
+}
+
+.hero .text1{
+    font-weight:900;
+    font-size: 30px;
+    text-align: center;
+    max-width: 400px;
+}
+
+.hero .text2{
+    font-weight: bolder;
+    font-size: 12px;
+    text-align: center;
+    max-width: 600px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .text3{
+    font-weight: 600;
+    font-size: 10px;
+    text-align: center;
+    max-width: 600px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .email .input{
+    padding: 4px 35px;
+    background-color: black;
+    opacity: 0.6;
+    color: white;
+    border: 1px solid rgb(167, 166, 166);
+    font-size: 12px;
+}
+
+.hero .email .start-btn{
+    padding:4px 25px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    width: 100%;
+    font-size: 10px;
+    
+
+}
+
+.first{
+    max-width: 90vw;
+}
+
+.first .txt1{
+    font-size: 20px;
+}
+
+.first .txt2{
+    font-size: 12px;
+}
+
+.faq h2{
+    font-size: 20px;
+
+}
+
+.faqbox{
+    font-size: 10px;
+     margin: 15px auto;
+}
+
+.f-container{
+    gap: 40px;
+}
+    
+}
+
+
+@media (max-width:400px) {
+    footer{
+        font-size: 12px;
+    }
+
+    .faqbox{
+        margin: 10px auto;
+    }
+}
